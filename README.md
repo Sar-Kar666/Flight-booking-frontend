@@ -20,7 +20,7 @@ A modern, responsive flight booking application built with Next.js and Tailwind 
 - **Icons**: Lucide React
 - **State Management**: React Hooks
 
-## Getting Started
+## Getting Started :-
 
 1.  **Install Dependencies**
     ```bash
